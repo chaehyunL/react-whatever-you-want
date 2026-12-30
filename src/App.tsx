@@ -6,8 +6,8 @@ function App() {
   return (
     <Routes>
       <Route path="/" element={<HomePage />} />
-      <Route path="/DeparturePage" element={<DeparturePage/>}/>
-      <Route path="/ArrivalPage" element={<ArrivalPage/>}/>
+      <Route path="/DeparturePage" element={<DeparturePage />} />
+      <Route path="/ArrivalPage" element={<ArrivalPage />} />
     </Routes>
 
   );
