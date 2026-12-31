@@ -1,6 +1,3 @@
-import { Link } from "react-router-dom";
-import departureImage from "../assets/이륙이미지.png";
-import arrivalImage from "../assets/이륙이미지.png";
 function HomePage() {
     return (
         <>
