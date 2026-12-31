@@ -27,5 +27,5 @@ export function getDepartures(){
 }
 
 export function getArrivals(){
-    return requestFlightsInformation("getPassengerArrivalsDSOdpOdp")
+    return requestFlightsInformation("getPassengerArrivalsDSOdp")
 }
